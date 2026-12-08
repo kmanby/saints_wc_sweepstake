@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07T23:09:21.589Z",
-  "seed": 20261207,
+  "generated": "2026-12-08T21:30:23.568Z",
+  "seed": 20261208,
   "sims": 10000,
   "source": "sports4cast-live",
   "source_updated": "2026-08-03T05:08:37.863094Z",
@@ -1725,9 +1725,8 @@
       "Ecuador": 1
     },
     "r32_10": {
-      "Algeria": 0.9996,
-      "Ecuador": 0.0003,
-      "Senegal": 0.0001
+      "Algeria": 0.9999,
+      "Ecuador": 0.0001
     },
     "r32_11": {
       "Bosnia-Herzegovina": 0.9999,
@@ -1749,8 +1748,7 @@
       "Senegal": 0.0001
     },
     "r32_16": {
-      "DR Congo": 0.9999,
-      "Senegal": 0.0001
+      "DR Congo": 1
     }
   }
 }
